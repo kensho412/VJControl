@@ -1,0 +1,5 @@
+# TouchDesigner / macOS
+.DS_Store
+VJControl/Backup/
+CrashAutoSave.*.toe
+*.toe.tmp
